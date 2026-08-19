@@ -480,15 +480,503 @@ section .wave.wave4 {
 }
 
 @media (max-width: 768px) and (orientation: portrait) {
-    section {
-        height: 300px !important;
-        background: red !important;
-    }
+    #mainTitle {
+    top: 20%;
+    left: 40%;
+    width: 100px;
+    height: 180px;
+    font-size: 60px;
+    letter-spacing: -2px;
+}
+
+#subTitle1 {
+    top: 15%;
+    left: 45.65%;
+    width: 190px;
+    height: 180px;
+    font-size: 20px;
+    letter-spacing: -1px;
+}
+
+#logo {
+    left: 18%;
+    top: 3%;
+    width: 250px;
+    height: 250px;
+}
+
+#subTitle2 {
+    top: 15%;
+    left: 49.65%;
+    width: 190px;
+    height: 180px;
+    font-size: 20px;
+    letter-spacing: -1px;
+}
+
+#searchFiltersBg {
+    top: 42%;
+    left: 12%;
+    width: 1000px;
+    height: 180px;
+}
+
+#dropbox {
+    top: 51%;
+    left: 14%;
+    width: 300px;
+    height: 74px; 
+    font-size: 20px;
+}
+
+#searchFiltersTxt {
+    left: 14%;
+    top: 44%;
+    width: 400px;
+    height: 10px;
+    font-size: 22px;
+    letter-spacing: -1px;
+}
+
+#buttonSee {
+    width: 80px;
+    height: 50px;
+    top: 53%;
+    left: 76.7%;
+    font-size: 22px;
+}
+
+section {
+    width: 100%;
+    bottom: 2%;
+    height: 640px;
+}
+
+section .wave {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+}
+
+section .wave.wave1 {
+    bottom: 0;
+}
+
+section .wave.wave2 {
+    bottom: 8px;
+}
+
+section .wave.wave3 {
+    bottom: 14px;
+}
+
+section .wave.wave4 {
+    bottom: 18px;
+}
+
+#lineLink {
+    top: 53%;
+    left: 76.7%;
+    width: 80px;
+    height: 50px;
+}
+
+#textSelectedLine {
+    top: 60%;
+    left: calc(76.7% + 40px);
+    transform: translateX(-50%);
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+#buttonInstagram {
+    top: 3%;
+    left: 1%;
+    width: 48px;
+    height: 48px;
+}
+
+#buttonFacebook {
+    top: 3%;
+    left: 5.5%;
+    width: 48px;
+    height: 48px;
+}
+
+#buttonX {
+    top: 3%;
+    left: 10%;
+    width: 48px;
+    height: 48px;
+}
+
+#buttonBusLines {
+    top: 73%;
+    left: 12%;
+    width: 130px;
+    height: 50px;
+    font-size: 17px;
+    letter-spacing: -1px;
+}
+
+#buttonBenefitsAndConditions {
+    top: 73%;
+    left: 27%;
+    width: 150px;
+    height: 50px;
+    font-size: 17px;
+    letter-spacing: -1px;
+}
+
+#buttonHistory {
+    top: 73%;
+    left: 44%;
+    width: 150px;
+    height: 50px;
+    font-size: 17px;
+    letter-spacing: -1px;
+}
+
+#buttonCoverage {
+    top: 73%;
+    left: 61%;
+    width: 150px;
+    height: 50px;
+    font-size: 17px;
+}
+
+#buttonActualState {
+    top: 73%;
+    left: 78.5%;
+    width: 150px;
+    height: 50px;
+    font-size: 17px;
+}
+
+#container {
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+}
+
+#containerInfo {
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+}
+
+.infoBackground {
+    top: 5%;
+    left: 16%;
+    width: 850px;
+    height: 550px;
+}
+
+.txt {
+    left: 17%;
+    top: 20%;
+    width: 830px;
+    font-size: 15px;
+    letter-spacing: -1px;
+}
+
+#buttonClose {
+    top: 6%;
+    left: 79.8%;
+    width: 26px;
+    height: 24px;
+}
+
+#aboutMe {
+    top: 1%;
+    left: 96.5%;
+    width: 38px;
+    height: 38px;
+    font-size: 26px;
+}
+
+#backgroundWhite {
+    width: 100%;
+    height: 70%;
+    top: 600px;
+}
+
+#txtSearchRamallo {
+    left: 2%;
+    top: 110%;
+    font-size: 24px;
+    letter-spacing: -1px;
+}
+
+#linkSearchRamallo {
+    left: 2.5%;
+    top: 120%;
+    width: 360px;
+    height: 20px;
+    font-size: 17px;
+    letter-spacing: -1px;
+}
+
+#txtlinkSearchRamallo {
+    left: 2.5%;
+    top: 117%;
+    width: 200px;
+    height: 20px;
+    font-size: 17px;
+    letter-spacing: -1px;
+}
 }
 
 @media (max-width: 768px) and (orientation: landscape) {
-    section {
-        height: 1000px !important;
-        background: blue !important;
-    }
+    #mainTitle {
+    top: 20%;
+    left: 40%;
+    width: 100px;
+    height: 180px;
+    font-size: 60px;
+    letter-spacing: -2px;
+}
+
+#subTitle1 {
+    top: 15%;
+    left: 45.65%;
+    width: 190px;
+    height: 180px;
+    font-size: 20px;
+    letter-spacing: -1px;
+}
+
+#logo {
+    left: 18%;
+    top: 3%;
+    width: 250px;
+    height: 250px;
+}
+
+#subTitle2 {
+    top: 15%;
+    left: 49.65%;
+    width: 190px;
+    height: 180px;
+    font-size: 20px;
+    letter-spacing: -1px;
+}
+
+#searchFiltersBg {
+    top: 42%;
+    left: 12%;
+    width: 1000px;
+    height: 180px;
+}
+
+#dropbox {
+    top: 51%;
+    left: 14%;
+    width: 300px;
+    height: 74px; 
+    font-size: 20px;
+}
+
+#searchFiltersTxt {
+    left: 14%;
+    top: 44%;
+    width: 400px;
+    height: 10px;
+    font-size: 22px;
+    letter-spacing: -1px;
+}
+
+#buttonSee {
+    width: 80px;
+    height: 50px;
+    top: 53%;
+    left: 76.7%;
+    font-size: 22px;
+}
+
+section {
+    width: 100%;
+    bottom: 2%;
+    height: 1700px;
+}
+
+section .wave {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+}
+
+section .wave.wave1 {
+    bottom: 0;
+}
+
+section .wave.wave2 {
+    bottom: 8px;
+}
+
+section .wave.wave3 {
+    bottom: 14px;
+}
+
+section .wave.wave4 {
+    bottom: 18px;
+}
+
+#lineLink {
+    top: 53%;
+    left: 76.7%;
+    width: 80px;
+    height: 50px;
+}
+
+#textSelectedLine {
+    top: 60%;
+    left: calc(76.7% + 40px);
+    transform: translateX(-50%);
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+#buttonInstagram {
+    top: 3%;
+    left: 1%;
+    width: 48px;
+    height: 48px;
+}
+
+#buttonFacebook {
+    top: 3%;
+    left: 5.5%;
+    width: 48px;
+    height: 48px;
+}
+
+#buttonX {
+    top: 3%;
+    left: 10%;
+    width: 48px;
+    height: 48px;
+}
+
+#buttonBusLines {
+    top: 73%;
+    left: 12%;
+    width: 130px;
+    height: 50px;
+    font-size: 17px;
+    letter-spacing: -1px;
+}
+
+#buttonBenefitsAndConditions {
+    top: 73%;
+    left: 27%;
+    width: 150px;
+    height: 50px;
+    font-size: 17px;
+    letter-spacing: -1px;
+}
+
+#buttonHistory {
+    top: 73%;
+    left: 44%;
+    width: 150px;
+    height: 50px;
+    font-size: 17px;
+    letter-spacing: -1px;
+}
+
+#buttonCoverage {
+    top: 73%;
+    left: 61%;
+    width: 150px;
+    height: 50px;
+    font-size: 17px;
+}
+
+#buttonActualState {
+    top: 73%;
+    left: 78.5%;
+    width: 150px;
+    height: 50px;
+    font-size: 17px;
+}
+
+#container {
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+}
+
+#containerInfo {
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+}
+
+.infoBackground {
+    top: 5%;
+    left: 16%;
+    width: 850px;
+    height: 550px;
+}
+
+.txt {
+    left: 17%;
+    top: 20%;
+    width: 830px;
+    font-size: 15px;
+    letter-spacing: -1px;
+}
+
+#buttonClose {
+    top: 6%;
+    left: 79.8%;
+    width: 26px;
+    height: 24px;
+}
+
+#aboutMe {
+    top: 1%;
+    left: 96.5%;
+    width: 38px;
+    height: 38px;
+    font-size: 26px;
+}
+
+#backgroundWhite {
+    width: 100%;
+    height: 70%;
+    top: 600px;
+}
+
+#txtSearchRamallo {
+    left: 2%;
+    top: 110%;
+    font-size: 24px;
+    letter-spacing: -1px;
+}
+
+#linkSearchRamallo {
+    left: 2.5%;
+    top: 120%;
+    width: 360px;
+    height: 20px;
+    font-size: 17px;
+    letter-spacing: -1px;
+}
+
+#txtlinkSearchRamallo {
+    left: 2.5%;
+    top: 117%;
+    width: 200px;
+    height: 20px;
+    font-size: 17px;
+    letter-spacing: -1px;
+}
 }
