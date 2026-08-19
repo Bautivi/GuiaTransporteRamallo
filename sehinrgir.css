@@ -1,0 +1,480 @@
+html, body {
+    margin: 0;
+    height: 1000px;
+}
+
+body {
+    background: linear-gradient(#3586ff 0%, #8bf3ff 50%);
+}
+
+#mainTitle {
+    position: absolute;
+    top: 20%;
+    left: 40%;
+    width: 100px;
+    height: 180px;
+    font-size: 60px;
+    font-weight: bolder;
+    font-family: "Ubuntu", sans-serif;
+    color: #82ff62;
+    letter-spacing: -2px;
+    text-shadow: 0px 0px 6px hsl(247, 20%, 36%);
+}
+
+#subTitle1 {
+    position: absolute;
+    top: 15%;
+    left: 45.65%;
+    width: 190px;
+    height: 180px;
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: "Ubuntu", sans-serif;
+    color: #fffc62;
+    letter-spacing: -1px;
+    text-shadow: 0px 0px 6px hsl(247, 20%, 36%);
+}
+
+#logo {
+    position: absolute;
+    left: 18%;
+    top: 3%;
+    width: 250px;
+    height: 250px;
+}
+
+#subTitle2 {
+    position: absolute;
+    top: 15%;
+    left: 49.65%;
+    width: 190px;
+    height: 180px;
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: "Ubuntu", sans-serif;
+    color: #ffffff;
+    letter-spacing: -1px;
+    text-shadow: 0px 0px 6px hsl(247, 20%, 36%);
+}
+
+#searchFiltersBg {
+    position: absolute;
+    top: 42%;
+    left: 12%;
+    width: 1000px;
+    height: 180px;
+    background: #ffffff;
+    box-shadow: 0px 0px 3px #5a84c8;
+    border-radius: 4px;
+}
+
+#dropbox {
+    position: absolute;
+    top: 51%;
+    left: 14%;
+    width: 300px;
+    height: 74px; 
+    color: hsl(247, 20%, 36%);
+    background-color: #fff;
+    border: 2px solid #82ff62;
+    border-radius: 4px;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+#searchFiltersTxt {
+    position: absolute;
+    font-family: "Ubuntu", sans-serif;
+    left: 14%;
+    top: 44%;
+    width: 400px;
+    height: 10px;
+    color: hsl(247, 20%, 36%);
+    font-weight: bolder;
+    font-size: 22px;
+    letter-spacing: -1px;
+}
+
+#buttonSee {
+    position: absolute;
+    width: 80px;
+    height: 50px;
+    top: 53%;
+    left: 76.7%;
+    background-color: #82ff62;
+    border-radius: 2px;
+    border: none;
+    box-shadow: 0px 0px 3px hsl(247, 20%, 36%); 
+    color: #fff;
+    font-weight: bolder;
+    font-size: 22px;
+    pointer-events: none;
+}
+
+.dropboxValues {
+    color: #639fff;
+}
+
+section {
+    position: relative;
+    width: 100%;
+    bottom: 2%;
+    height: 640px;
+    background: linear-gradient(var(--c1), var(--c1), var(--c1), var(--c2));
+    overflow: hidden;
+}
+
+section .wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background: url(wave.png);
+    background-size: 100% 80px;
+}
+
+section .wave.wave1 {
+    animation: animate 30s linear infinite;
+    z-index: 4;
+    opacity: 1;
+    bottom: 0;
+}
+
+section .wave.wave2 {
+    animation: animate2 15s linear infinite;
+    z-index: 3;
+    opacity: 0.5;
+    animation-delay: -5s;
+    bottom: 8px;
+}
+
+section .wave.wave3 {
+    animation: animate 30s linear infinite;
+    z-index: 2;
+    opacity: 0.2;
+    animation-delay: -2s;
+    bottom: 14px;
+}
+
+section .wave.wave4 {
+    animation: animate 5s linear infinite;
+    z-index: 1;
+    opacity: 0.7;
+    animation-delay: -5s;
+    bottom: 18px;
+}
+
+@keyframes animate {
+    0% { background-position-x: 0; }
+    100% { background-position-x: 1000px; }
+}
+
+@keyframes animate2 {
+    0% { background-position-x: 0; }
+    100% { background-position-x: -1000px; }
+}
+
+#lineLink {
+    position: absolute;
+    top: 53%;
+    left: 76.7%;
+    width: 80px;
+    height: 50px;
+    background: #f00;
+    pointer-events: all;
+}
+
+#textSelectedLine {
+    position: absolute;
+    top: 60%;
+    left: calc(76.7% + 40px);
+    transform: translateX(-50%);
+
+    font-size: 13px;
+    font-weight: bolder;
+    font-family: "Ubuntu", sans-serif;
+    color: #b7b2d4;
+    letter-spacing: 1px;
+}
+
+#buttonInstagram {
+    position: absolute;
+    top: 3%;
+    left: 1%;
+    width: 48px;
+    height: 48px;
+    background-image: url(instagram.png);
+    background-size: 75%;   /* o cover */
+    background-repeat: no-repeat;
+    background-color: #529dff;
+    background-position: center;
+    border-radius: 50%;
+}
+
+#buttonFacebook {
+    position: absolute;
+    top: 3%;
+    left: 5.5%;
+    width: 48px;
+    height: 48px;
+    background-image: url(facebook.png);
+    background-size: 75%;   /* o cover */
+    background-repeat: no-repeat;
+    background-color: #529dff;
+    background-position: center;
+    border-radius: 50%;
+}
+
+#buttonX {
+    position: absolute;
+    top: 3%;
+    left: 10%;
+    width: 48px;
+    height: 48px;
+    background-image: url(x.png);
+    background-size: 75%;   /* o cover */
+    background-repeat: no-repeat;
+    background-color: #529dff;
+    background-position: center;
+    border-radius: 50%;
+}
+
+#buttonBusLines {
+    position: absolute;
+    top: 73%;
+    left: 12%;
+
+    width: 130px;
+    height: 50px;
+
+    background-color: #fffc62;
+    border-radius: 10px;
+    border: none;
+
+    color: hsl(247, 20%, 36%);
+    font-weight: bolder;
+    font-size: 17px;
+    letter-spacing: -1px;
+    box-shadow: 0px 0px 3px #5a84c8;
+}
+
+#buttonBenefitsAndConditions {
+    position: absolute;
+    top: 73%;
+    left: 27%;
+
+    width: 150px;
+    height: 50px;
+
+    background-color: #fffc62;
+    border-radius: 10px;
+    border: none;
+
+    color: hsl(247, 20%, 36%);
+    font-weight: bolder;
+    font-size: 17px;
+    letter-spacing: -1px;
+    box-shadow: 0px 0px 3px #5a84c8;
+}
+
+#buttonHistory {
+    position: absolute;
+    top: 73%;
+    left: 44%;
+
+    width: 150px;
+    height: 50px;
+
+    background-color: #fffc62;
+    border-radius: 10px;
+    border: none;
+
+    color: hsl(247, 20%, 36%);
+    font-weight: bolder;
+    font-size: 17px;
+    letter-spacing: -1px;
+    box-shadow: 0px 0px 3px #5a84c8;
+}
+
+#buttonCoverage {
+    position: absolute;
+    top: 73%;
+    left: 61%;
+
+    width: 150px;
+    height: 50px;
+
+    background-color: #fffc62;
+    border-radius: 10px;
+    border: none;
+
+    color: hsl(247, 20%, 36%);
+    font-weight: bolder;
+    font-size: 17px;
+    letter-spacing: -1px;
+    box-shadow: 0px 0px 3px #5a84c8;
+}
+
+#buttonActualState {
+    position: absolute;
+    top: 73%;
+    left: 78.5%;
+
+    width: 150px;
+    height: 50px;
+
+    background-color: #fffc62;
+    border-radius: 10px;
+    border: none;
+
+    color: hsl(247, 20%, 36%);
+    font-weight: bolder;
+    font-size: 17px;
+    letter-spacing: -1px;
+    box-shadow: 0px 0px 3px #5a84c8;
+}
+
+#container {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+    background-color: #17002d;
+    opacity: 0;
+}
+
+#containerInfo {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 99990;
+}
+
+.infoBackground {
+    position: absolute;
+    top: 5%;
+    left: 16%;
+    width: 850px;
+    height: 550px;
+
+    background-color: #fff;
+    opacity: 1;
+    border-radius: 14px;
+}
+
+.txt {
+    position: absolute;
+    left: 17%;
+    top: 20%;
+    width: 830px;
+
+    color: hsl(247, 20%, 36%);
+    font-weight: bolder;
+    font-size: 15px;
+    letter-spacing: -1px;
+    font-family: "Ubuntu", sans-serif;
+}
+
+#buttonClose {
+    position: absolute;
+    top: 6%;
+    left: 79.8%;
+
+    width: 26px;
+    height: 24px;
+
+    background-color: #ff3a5e;
+    color: #fff;
+    
+    border: none;
+    border-radius: 4px;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 99999;
+}
+
+#aboutMe {
+    position: absolute;
+    top: 1%;
+    left: 96.5%;
+    width: 38px;
+    height: 38px;
+    background-color: #529dff;
+    background-position: center;
+    border-radius: 50%;
+    border: none;
+
+    color: #fff;
+    font-weight: bolder;
+    font-size: 26px;
+    font-family: "Ubuntu", sans-serif;
+}
+
+#backgroundWhite {
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    top: 600px;
+    background: #fff;
+}
+
+#txtSearchRamallo {
+    position: absolute;
+
+    left: 2%;
+    top: 110%;
+
+    color: #3586ff;
+    font-weight: bolder;
+    font-size: 24px;
+    font-family: "Ubuntu", sans-serif;
+    letter-spacing: -1px;
+    font-style: italic;
+
+    z-index: 9999;
+}
+
+#linkSearchRamallo {
+    position: absolute;
+
+    left: 2.5%;
+    top: 120%;
+
+    width: 360px;
+    height: 20px;
+
+    color: hsl(247, 20%, 36%);
+    font-weight: bolder;
+    font-size: 17px;
+    font-family: "Ubuntu", sans-serif;
+    letter-spacing: -1px;
+
+    z-index: 9999;
+    pointer-events: all;
+}
+
+#txtlinkSearchRamallo {
+    position: absolute;
+
+    left: 2.5%;
+    top: 117%;
+
+    width: 200px;
+    height: 20px;
+
+    color: hsl(247, 20%, 36%);
+    font-weight: bolder;
+    font-size: 17px;
+    font-family: "Ubuntu", sans-serif;
+    letter-spacing: -1px;
+    text-decoration: underline;
+
+    z-index: 9999;
+}
