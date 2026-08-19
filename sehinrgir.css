@@ -950,9 +950,10 @@ section .wave.wave4 {
 }
 
 #backgroundWhite {
+    position: absolute;
     width: 100%;
     height: 70%;
-    top: 100%;
+    top: 140%;
 }
 
 #txtSearchRamallo {
